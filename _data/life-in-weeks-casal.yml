@@ -355,7 +355,7 @@
     category: "Aniversário"
 
 '2026-03-05': 
-  - name: "🖋️🇺🇸 Assinatura contrato mudança"
+  - name: "🖋️ Assinatura contrato mudança"
     category: "Trabalho"
 
 '2025-03-30':
@@ -365,7 +365,7 @@
 '2026-05-04':
   - name: "🇺🇸 Viagem Las Vegas"
     category: "Viagens"
-
+    
 '2026-07-11':
   - name: "🇺🇸 Mudança para os EUA"
     category: "milestone"
@@ -374,18 +374,39 @@
   - name: "🏢 Pegamos a chave do South Dixie"
     category: "milestone"    
 
+'2026-08-05':
+  - name: "💍 3o Aniversário de casamento"
+    category: "Aniversário"    
+
 '2026-08-22':
   - name: "🇺🇸 Viagem Orlando"
     category: "Viagens"    
 
 '2026-08-28':
-  - name: "🇺🇸🚙 Pegamos o TAOS"
+  - name: "🚙 Pegamos o TAOS"
     category: "milestone"    
 
 '2026-09-02':
-  - name: "🇺🇸🐕 Chegada do Toddy aos EUA"
+  - name: "🐕 Chegada do Toddy aos EUA"
     category: "milestone"
 
 '2026-09-02':
   - name: "💵 Ajuste"
+    category: "milestone" 
+
+'2026-11-21':
+  - name: "🏡 Mudança para casa em Kendall"
     category: "milestone"    
+
+'2026-12-06':
+  - name: "🇧🇷 Viagem Brasil"
+    category: "Viagens"
+
+'2026-12-24':
+  - name: "🎄 Natal em casa"
+    category: "Outros"
+
+'2027-01-28': 
+  - name: "🎂 Vitor faz 41 anos"
+    category: "Aniversário"
+    
